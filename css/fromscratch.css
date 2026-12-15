@@ -1,0 +1,69 @@
+body { 
+    margin: 0;
+    background-color: rgb(219, 206, 206);
+}
+
+.page-link {
+    font-size: large;
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+}
+
+.site-header { 
+    
+    top: 0;
+    background: blueviolet;
+    color: white;
+    text-align: center;
+    padding: .5rem;
+
+}
+
+.my-books {
+    position: relative;
+    list-style: none;
+    padding-left: 0;
+    margin: 0 auto;
+    text-align: center;
+    width: fit-content;
+    font-family: 'Times New Roman', Times, serif;
+    font-style: normal;
+}
+
+.youtube-link {
+    text-align: center;
+}
+
+
+.alps-img {
+   text-align: center;
+}
+
+.alps-img {
+    max-width: 100%;
+    height: auto;
+}
+
+.tableau-Placeholder {
+    width: 100%;
+    max-width: 750px;
+    text-align: center;
+    
+    padding-left: 0;
+    margin: 0 auto;
+
+}
+
+.web-link {
+    color: azure;
+    background-color: blueviolet;
+    position: sticky;
+    bottom: 0;
+    padding: 10px;
+    font-size: large;
+    font-family: 'Courier New', Courier, monospace;
+    
+}
+.web-link a {
+    color: white;
+}
